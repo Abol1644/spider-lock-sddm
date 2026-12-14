@@ -154,7 +154,7 @@ Item {
 
         Reveal {
             id: avatarR; delay: 0
-            width: 150; height: 150
+            width: 225; height: 225
             anchors.horizontalCenter: parent.horizontalCenter
             Image {
                 id: avatarImg
