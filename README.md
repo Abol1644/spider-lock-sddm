@@ -44,3 +44,15 @@ See the main configuration in `configs/default.conf`.
 ## License
 
 GPL-3.0-or-later. See `LICENSE`. Original theme © uiriansan. Hasklig and Red Hat fonts are under the SIL OFL (`fonts/OFL.txt`).
+
+## Plasma lock screen (Super + L)
+
+SDDM only handles the login screen. The matching Plasma lock screen lives in `plasma-lockscreen/`.
+
+```bash
+./plasma-lockscreen/install.sh          # install (per-user override)
+/usr/lib/kscreenlocker_greet --testing  # test without locking
+./plasma-lockscreen/install.sh --uninstall
+```
+
+Re-run the installer after Plasma updates.
