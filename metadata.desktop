@@ -1,0 +1,17 @@
+; https://github.com/uiriansan/SilentSDDM
+; Forked from SilentSDDM by uiriansan (GPL-3.0)
+
+[SddmGreeterTheme]
+Name=Spider Lock
+Type=sddm-theme
+Description=Spider-themed SDDM login screen with slide and blur animations.
+License=GPL-3.0-or-later
+Version=1.0.0
+Theme-Id=spider-lock
+Theme-API=2.0
+MainScript=Main.qml
+Screenshot=backgrounds/spider.png
+TranslationsDirectory=translations
+QtVersion=6
+
+ConfigFile=configs/default.conf
